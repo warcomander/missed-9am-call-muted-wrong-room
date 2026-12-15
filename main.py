@@ -13,8 +13,9 @@ import argparse
 import os
 import sys
 
-# The excuse itself: joined on time, greeted an empty room, and only
-# realised twenty minutes later it was the wrong call, muted throughout.
+# The excuse itself: joined on time at 8:59, greeted an empty room, and
+# only at 9:20 realised it was the wrong call, muted throughout — the
+# most believable modern mishap, with the punch inside the line.
 # No alarm clock, no traffic, no oversleeping.
 LINE = (
     "Sorry — I joined at 8:59, said good morning to an empty room, "
